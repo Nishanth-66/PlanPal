@@ -1,0 +1,170 @@
+h1 {
+  font-style: italic;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+/* Clear All Tasks button centered below task list */
+.clear-btn {
+  display: block;          /* makes it a block element */
+  margin: 20px auto;       /* auto left/right centers it */
+  background-color:  #FFC300; /* green */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+  text-align: center;      /* ensures text is centered inside */
+  width: fit-content;      /* button only as wide as text */
+}
+
+.clear-btn:hover {
+  background-color: #FFC300;
+}
+
+body {
+  background-color: #000000; /* black background */
+  color: #ffffff;            /* white text for contrast */
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* 🟡 Input and Add Task button */
+#inp {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 500px;
+}
+
+#inp input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #444;
+  border-radius: 6px;
+  background-color: #111;
+  color: #fff;
+}
+
+#inp button {
+  background-color: #FFD700; /* yellow */
+  color: #000;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+#inp button:hover {
+  background-color: #FFC300;
+}
+
+/* 🟡 Dropdowns */
+#btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#btns select {
+  padding: 8px;
+  border: 2px solid #444;
+  border-radius: 6px;
+  background-color: #000;
+  color: #FFD700;
+  font-weight: bold;
+}
+
+/* 🟡 Task list */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 500px;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.1);
+}
+
+/* 🟡 Task buttons */
+.task-button {
+  display: flex;
+  gap: 8px;
+}
+
+.task-button button {
+  background-color: #FFD700;
+  color: #000;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.task-button button:hover {
+  background-color: #FFC300;
+}
+
+/* 🟡 Clear All Tasks button */
+.clear-all {
+  display: block;
+  margin: 25px auto;
+  background-color: #FFD700;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: background-color 0.3s ease;
+  width: fit-content;
+}
+
+.clear-all:hover {
+  background-color: #FFC300;
+}
+
+/* 🟡 Progress tracker */
+.progress-tracker {
+  max-width: 500px;
+  margin: 20px auto;
+  text-align: center;
+  color: #fff;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #333;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.progress {
+  height: 100%;
+  background-color: #FFD700;
+  transition: width 0.5s ease-in-out;
+}
